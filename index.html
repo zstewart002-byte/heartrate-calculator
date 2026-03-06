@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Max Heart Rate Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MHR Calculator</h1>
+        
+        <div class="input-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" placeholder="Enter age" min="1" max="120">
+        </div>
+
+        <div class="input-group">
+            <label>Gender</label>
+            <select id="gender">
+                <option value="man">Man</option>
+                <option value="woman">Woman</option>
+                <option value="non-binary">Non-Binary</option>
+                <option value="disclose">Prefer not to disclose</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Relative Fitness Level</label>
+            <div class="radio-group">
+                <label><input type="radio" name="fitness" value="fit"> Fit</label>
+                <label><input type="radio" name="fitness" value="not-fit" checked> Not Fit</label>
+            </div>
+        </div>
+
+        <button onclick="calculateMHR()">Calculate Heart Rate</button>
+
+        <div id="result-container" class="hidden">
+            <div class="heart-wrapper">
+                <div id="heart" class="heart"></div>
+                <span id="mhr-display">--</span>
+            </div>
+            <p class="formula-note" id="formula-name"></p>
+        </div>
+
+        <hr>
+        <p class="disclaimer">
+            <strong>Disclaimer:</strong> This calculator is for informational purposes only and does not constitute medical advice. Maximum heart rate formulas are estimates. Always consult with a healthcare professional before beginning a new exercise program or if you have underlying health conditions.
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
